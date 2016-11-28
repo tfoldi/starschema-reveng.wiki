@@ -43,6 +43,9 @@ We found edesanyad. Let's go and see what it does.
 Let's debug it.
 
 ```
+[0x0040070f]> ood 
+[0x0040070f]> db 0x0040070f
+[0x0040070f]> dc 
 [0x0040070f]> dr rsp
 0x7ffc4d2edc10
 [0x0040070f]> dr rbp
